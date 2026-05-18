@@ -27,6 +27,7 @@
 |---------|-------------|-------|
 | [AI Chat Loop](https://github.com/changchang886/ai-chat-loop) | 多 LLM 持续对话引擎，豆包 × DeepSeek 自主交互 + 邮件推送 | Python · OpenAI SDK · SMTP |
 | [EBO Air Tools](https://github.com/changchang886/ebo-air-tools) | EBO 机器人 IoT 协议逆向，纯手写 MQTT 客户端脱离原厂 App | Python · MQTT · 阿里云 IoT |
+| [Travel Album](https://github.com/changchang886/travel-album) | AI 旅行相册生成器：照片筛选 → 自动排版 → 可打印 PDF | Python · fpdf2 · OpenAI API |
 | [Car Insurance Mining](https://github.com/changchang886/car-insurance-mining) | 车险潜在客户数据挖掘，多城市多关键词公开信息搜集 | Node.js · Web Scraping |
 
 ### 📫 Let's Connect
